@@ -2,7 +2,7 @@
 
 > Sculpted in scent.
 
-A 3D web application built for the **3D Applications** module, University of Sussex (2025/26). Three original perfume bottles — *Obsidian*, *Blush*, *Verde* — rendered in the browser entirely with Three.js. No external models, no asset pipeline.
+A 3D web application built for the **3D Applications** module. Three original perfume bottles — *Obsidian*, *Blush*, *Verde* — rendered in the browser entirely with Three.js. No external models, no asset pipeline.
 
 ## Run
 
@@ -24,8 +24,6 @@ Then visit <http://localhost:8000/>.
 | --- | --- |
 | `index.html` | The gallery — 3D viewer with model selector, view toggles, lighting, and camera presets |
 | `about.html` | Project description, the three models, statement of originality, references |
-| `sitemap.html` | Full site map |
-| `submission.html` | Submission metadata and declaration |
 
 ## Stack
 
@@ -60,8 +58,6 @@ The three fragrances differ in profile shape, glass colour/transmission, cap mat
 .
 ├── index.html
 ├── about.html
-├── sitemap.html
-├── submission.html
 ├── README.md
 ├── css/
 │   └── style.css
