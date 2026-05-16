@@ -1,0 +1,103 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About - AURÉLIE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">AURÉLIE</span>
+      <span class="logo-strap">Sculpted in scent</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Gallery</a>
+      <a href="about.html" class="is-active">About</a>
+      <a href="https://github.com/vinitrajsingh/Perfume-ThreeJS" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="prose">
+    <article>
+      <p class="eyebrow">About</p>
+      <h1>A small fragrance house, examined in three dimensions.</h1>
+      <p class="lede">
+        AURÉLIE is a 3D web application that presents three fictional perfumes -
+        <em>Obsidian</em>, <em>Blush</em>, and <em>Verde</em> - as interactive
+        sculptural objects. The viewer can rotate, light, and inspect each
+        bottle in the browser.
+      </p>
+
+      <h2>The application</h2>
+      <p>
+        Every bottle is constructed at runtime from Three.js geometry primitives
+        - a <code>LatheGeometry</code> revolved from a 2D profile of points for
+        the body and neck, a <code>CylinderGeometry</code> for the cap, and an
+        open-ended cylinder textured with a <code>CanvasTexture</code> for the
+        wordmark label. 
+      </p>
+      <p>
+        Interaction is wired through plain DOM event listeners. Camera presets use
+        GSAP to ease between angles. Lighting is composed from three independent
+        sources - ambient, key, and rim - each toggleable from the panel. A
+        wireframe view exposes the underlying geometry.
+      </p>
+
+      <h2>The models</h2>
+      <dl class="model-list">
+        <dt>Obsidian</dt><dd>Architectural rectangular flask | smoked glass | matte black cap. Vetiver, smoked oud, leather.</dd>
+        <dt>Blush</dt><dd>Curved cylinder | frosted rose glass | satin rose-gold cap. Damask rose, lychee, suede musk.</dd>
+        <dt>Verde</dt><dd>Apothecary column | emerald glass | brushed brass cap. Fig leaf, vetiver, cedarwood.</dd>
+      </dl>
+
+      <h2>Statement of originality</h2>
+      <p>
+        The brand identity, page layout, copy, and 3D scene composition were
+        designed by the author for this assignment. The procedural bottle
+        geometry, materials, lighting setup, and runtime-generated label
+        textures are original to this project. Third-party libraries (Three.js,
+        GSAP) are used under their respective open-source licences and are
+        credited below. No code, models, or textures were copied from the lab
+        brand exercises.
+      </p>
+
+      <h2>References</h2>
+      <ul class="refs">
+        <li>Three.js documentation - <a href="https://threejs.org/docs/" target="_blank" rel="noopener">threejs.org/docs</a></li>
+        <li>Three.js examples (LatheGeometry, MeshPhysicalMaterial) - <a href="https://threejs.org/examples/" target="_blank" rel="noopener">threejs.org/examples</a></li>
+
+        <li>GSAP documentation - <a href="https://gsap.com/docs/v3/" target="_blank" rel="noopener">gsap.com/docs/v3</a></li>
+        <li>MDN Web Docs - <a href="https://developer.mozilla.org/" target="_blank" rel="noopener">developer.mozilla.org</a></li>
+      </ul>
+
+      <h2>Visual inspiration</h2>
+      <p>
+        The bottle silhouettes, material palette, and editorial layout were
+        informed by luxury fragrance design particularly the architectural
+        flacons and product photography of these houses. No assets, marks, or
+        copyrighted material were copied; references serve only as visual
+        direction.
+      </p>
+      <ul class="refs">
+        <li>Tom Ford Private Blend - <a href="https://www.tomfordbeauty.com/" target="_blank" rel="noopener">tomfordbeauty.com</a></li>
+        <li>Byredo - <a href="https://www.byredo.com/" target="_blank" rel="noopener">byredo.com</a></li>
+        <li>Maison Francis Kurkdjian - <a href="https://www.franciskurkdjian.com/" target="_blank" rel="noopener">franciskurkdjian.com</a></li>
+        <li>Le Labo Fragrances - <a href="https://www.lelabofragrances.com/" target="_blank" rel="noopener">lelabofragrances.com</a></li>
+      </ul>
+
+      <h2>Stack</h2>
+      <ul class="refs">
+        <li>HTML5, CSS3, modern ECMAScript modules - no build step.</li>
+        <li>Three.js r160 via CDN import map.</li>
+        <li>GSAP 3 for camera transitions.</li>
+        <li>Cormorant Garamond + Inter via Google Fonts.</li>
+      </ul>
+    </article>
+  </main>
+</body>
+</html>

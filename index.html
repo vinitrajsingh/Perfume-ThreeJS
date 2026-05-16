@@ -1,0 +1,101 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AURÉLIE - Sculpted in scent</title>
+  <meta name="description" content="AURÉLIE - a 3D fragrance gallery. Three perfume bottles, examined in light." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!--
+    Off-screen font warm-up. Browsers download web fonts lazily and only
+    register them for <canvas> once something on the page is actually
+    rendering with them. Without this block, canvas falls back to a
+    system serif (Garamond / Times New Roman) for weights 300/400 and
+    every "weight change" we ask for has no visible effect.
+  -->
+  <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;visibility:hidden;pointer-events:none;">
+    <span style="font-family:'Cormorant Garamond';font-weight:300;">Aa</span>
+    <span style="font-family:'Cormorant Garamond';font-weight:400;">Aa</span>
+    <span style="font-family:'Cormorant Garamond';font-weight:500;">Aa</span>
+    <span style="font-family:'Inter';font-weight:300;">Aa</span>
+  </div>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">AURÉLIE</span>
+      <span class="logo-strap">Sculpted in scent</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" class="is-active">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="https://github.com/vinitrajsingh/Perfume-ThreeJS" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="stage">
+    <section class="viewer" aria-label="3D model viewer">
+      <div id="canvas-host" class="canvas-host"></div>
+      <p class="viewer-hint">Drag to rotate · Scroll to zoom · Right-click to pan</p>
+    </section>
+
+    <aside class="panel">
+      <p class="eyebrow">No. <span id="model-index">01</span> / 03</p>
+      <h1 id="model-name" class="model-name">Obsidian</h1>
+      <p id="model-desc" class="model-desc">Architectural smoked glass - vetiver, smoked oud, leather.</p>
+
+      <section class="control-group">
+        <h2 class="control-title">Fragrance</h2>
+        <div class="model-select" role="tablist">
+          <button class="select-btn is-active" data-model="obsidian" role="tab">Obsidian</button>
+          <button class="select-btn" data-model="blush" role="tab">Blush</button>
+          <button class="select-btn" data-model="verde" role="tab">Verde</button>
+        </div>
+      </section>
+
+      <section class="control-group">
+        <h2 class="control-title">View</h2>
+        <div class="control-row">
+          <button id="btn-wireframe" class="ctrl-btn">Wireframe</button>
+          <button id="btn-rotate" class="ctrl-btn">Auto-rotate</button>
+          <button id="btn-animate" class="ctrl-btn">Open Cap</button>
+        </div>
+      </section>
+
+      <section class="control-group">
+        <h2 class="control-title">Light</h2>
+        <div class="control-row">
+          <button id="btn-ambient" class="ctrl-btn">Ambient</button>
+          <button id="btn-key" class="ctrl-btn">Key light</button>
+          <button id="btn-rim" class="ctrl-btn">Rim light</button>
+        </div>
+      </section>
+
+      <section class="control-group">
+        <h2 class="control-title">Camera</h2>
+        <div class="control-row">
+          <button class="ctrl-btn" data-camera="front">Front</button>
+          <button class="ctrl-btn" data-camera="top">Top</button>
+          <button class="ctrl-btn" data-camera="side">Side</button>
+          <button class="ctrl-btn" data-camera="reset">Reset</button>
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script type="module" src="js/main.js?v=18"></script>
+</body>
+</html>
